@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Include Phosphor Icons for modern icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Tasks</h1>
+      <p class="subtitle">Stay organized and focused.</p>
+    </header>
+
+    <div class="input-group">
+      <input type="text" id="task-input" placeholder="What needs to be done?" aria-label="New task input" autocomplete="off">
+      <button id="add-btn" class="primary-btn" aria-label="Add task">
+        <i class="ph ph-plus"></i>
+      </button>
+    </div>
+
+    <div class="task-list-container">
+      <ul id="task-list" class="task-list">
+        <!-- Tasks will be injected here via JavaScript -->
+      </ul>
+      <div id="empty-state" class="empty-state">
+        <i class="ph ph-check-circle"></i>
+        <p>All caught up!</p>
+      </div>
+    </div>
+    
+    <footer class="app-footer">
+      <span id="task-count">0 tasks pending</span>
+      <button id="clear-completed" class="text-btn">Clear completed</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
